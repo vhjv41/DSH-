@@ -1,0 +1,39 @@
+# 运行时数据(池子、事件、诊断)—— 每人本地不同,不入库
+data/
+
+# 改造前的本地快照 —— 不入库
+backups/
+*.bak
+*.bak-v*
+
+# 依赖与日志
+node_modules/
+*.log
+pnpm-lock.yaml
+
+# TTS 临时产物与音色试听(本地调试用,不入库)
+tts/_*.mp3
+tts/_*.json
+tts/_*.log
+tts/_*.txt
+tts/_*.py
+tts/试听_*.mp3
+tts/*_cache/
+
+# 本地参考素材
+参考展示图.jpg
+ZG1.orig.jpg
+
+# 素材预览（gen_assets.py / import_gallery.py 的产物，只看不打包）
+_devtools/素材预览/*.jpg
+_devtools/素材预览/props/
+_devtools/素材预览/mood/
+_devtools/素材预览/covers/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.tmp
+
+# 拆 client.js 前的临时备份(产物可重建,不入库)
+client.js.bak-*

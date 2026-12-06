@@ -1,0 +1,17 @@
+[
+  "pages-base.js",
+  "pages-page-fuck.js",
+  "pages-page-care.js",
+  "pages-page-records.js",
+  "pages-page-eventlog.js",
+  "pages-page-trend.js",
+  "pages-page-appearance.js",
+  "pages-page-props.js",
+  "pages-page-scenario.js",
+  "pages-page-game.js",
+  "pages-page-relation.js",
+  "pages-page-quest.js",
+  "pages-page-knowledge.js",
+  "pages-page-weapon.js",
+  "pages-page-herlive.js"
+]

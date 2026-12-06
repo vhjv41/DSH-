@@ -1,0 +1,78 @@
+{
+ "version": 2,
+ "note": "优菈原始 8 张心情立绘（无男性，同一角色）",
+ "images": [
+  {
+   "id": "shy",
+   "mood": "shy",
+   "label": "害羞·女仆",
+   "file": "shy.jpg",
+   "w": 720,
+   "h": 1239,
+   "kb": 124
+  },
+  {
+   "id": "daily",
+   "mood": "calm",
+   "label": "日常·洗衣",
+   "file": "daily.jpg",
+   "w": 720,
+   "h": 1284,
+   "kb": 89
+  },
+  {
+   "id": "formal",
+   "mood": "happy",
+   "label": "华丽·内衣",
+   "file": "formal.jpg",
+   "w": 720,
+   "h": 1111,
+   "kb": 127
+  },
+  {
+   "id": "battle",
+   "mood": "playful",
+   "label": "战斗·回眸",
+   "file": "battle.jpg",
+   "w": 720,
+   "h": 1280,
+   "kb": 99
+  },
+  {
+   "id": "forest",
+   "mood": "tender",
+   "label": "森林·戏水",
+   "file": "forest.jpg",
+   "w": 720,
+   "h": 1351,
+   "kb": 167
+  },
+  {
+   "id": "calm2",
+   "mood": "calm",
+   "label": "温柔·倚靠",
+   "file": "calm2.jpg",
+   "w": 720,
+   "h": 1270,
+   "kb": 152
+  },
+  {
+   "id": "elegant",
+   "mood": "love",
+   "label": "雪原·凝望",
+   "file": "elegant.jpg",
+   "w": 720,
+   "h": 1127,
+   "kb": 120
+  },
+  {
+   "id": "cute",
+   "mood": "needy",
+   "label": "撒娇·靠过来",
+   "file": "cute.jpg",
+   "w": 720,
+   "h": 1045,
+   "kb": 119
+  }
+ ]
+}
